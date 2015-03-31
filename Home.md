@@ -1,6 +1,7 @@
 #__IGViz__  
 Interactive Generic Visualization library(IGViz) is a wrapper around powerful vega.js library. It makes charting easy by adding required boilerplate code so that developers/designers can get started in few minutes.
 
+---
 ##D3 , Vega vs IGViz
 
 D3 provides more flexiblity as it is a generic SVG manipulation framework , Only down side with D3 is it  needs more coding. On the other hand Vega.js provides more user friendly visualization grammar which can be used to express the developer's requirement in a declarative manner while it is more towards the chart designing rather than generic svg designing library. Again the down side is it needs bit more time to understand the grammer and need many configurations to setup in real use cases.
@@ -42,4 +43,6 @@ IGViz on the other hand is a wrapper around Vega.js and it has pre defined chart
 
 ---
 ## Samples Site
-[dunithd.github.io/igviz/samples/index.html](dunithd.github.io/igviz/samples/index.html)
+[dunithd.github.io/igviz/samples/index.html](http://dunithd.github.io/igviz/samples/index.html)
+
+---
